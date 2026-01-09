@@ -1,0 +1,21 @@
+{
+  "name": "curso-electron",
+  "version": "1.0.0",
+  "description": "Curso do site oficial do Electron.",
+  "keywords": [
+    "electron",
+    "desktop",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "author": "a.netopetit@gmail.com",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7"
+  }
+}
